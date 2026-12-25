@@ -1,0 +1,6 @@
+{
+  "name": "Zufa Studio — Photo Booth",
+  "description": "Self photo booth interaktif di browser dengan pilihan layout strip dan grid, filter studio, hitung mundur, cetak langsung, dan galeri lokal.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
